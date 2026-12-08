@@ -1016,11 +1016,48 @@
     "bibtex": "@inproceedings{liu2026a2rag,\n  title = {A2RAG: Adaptive Agentic Graph Retrieval for Cost-Aware and Reliable Reasoning},\n  author = {Liu, Jiate and Chen, Zebin and Qiao, Shaobo and Ju, Mingchen and Zhang, Danting and Han, Bocheng and Yu, Shuyue and Shu, Xin and Wu, Jinglin and Wen, Dong and Cao, Xin and Liu, Guanfeng and Yang, Zhengyi},\n  url = {http://dx.doi.org/10.1109/icdew71238.2026.00024},\n  DOI = {10.1109/icdew71238.2026.00024},\n  booktitle = {2026 IEEE 42nd International Conference on Data Engineering Workshops (ICDEW)},\n  publisher = {IEEE},\n  year = {2026},\n  month = May,\n  pages = {187-196}\n}"
   },
   {
-    "id": "zhang2026heliostrace",
+    "id": "li2026ownership",
     "type": "conference",
     "status": "accepted",
     "year": 2026,
     "displayOrder": 15,
+    "awardDisplayOrder": 13,
+    "title": "Ownership Tracing in AI Tutoring: Correcting Apparent Mastery with Source-of-Practice Evidence",
+    "authors": [
+      "Sichao Li",
+      "Weiyuan Wang",
+      "Sai Ma",
+      "Ye Wei",
+      "Zhengyi Yang"
+    ],
+    "venue": "ICDM 2026 Education Forum",
+    "venueUrl": "https://icdm2026.neu.edu.cn/CallforEducationForum/list.htm",
+    "hostVenue": {
+      "name": "IEEE International Conference on Data Mining",
+      "shortName": "ICDM",
+      "year": 2026,
+      "rankings": {
+        "core2023": "A*",
+        "icore2026": "A*",
+        "ccf": "B"
+      }
+    },
+    "award": "Distinguished Education Paper Award",
+    "tags": [
+      "Education",
+      "AI Tutoring",
+      "Learning Analytics"
+    ],
+    "researchAreas": [
+      "Data for Real-World Applications"
+    ]
+  },
+  {
+    "id": "zhang2026heliostrace",
+    "type": "conference",
+    "status": "accepted",
+    "year": 2026,
+    "displayOrder": 16,
     "title": "HeliosTrace: Profiling Data Mining Pipelines on Apple Silicon GPUs with Unified Memory",
     "authors": [
       "Yizhe Zhang",
@@ -1062,7 +1099,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2026,
-    "displayOrder": 16,
+    "displayOrder": 17,
     "title": "EulerESG: A Unified Platform for Standards-Aware ESG Disclosure Analysis",
     "authors": [
       "Yi Ding",
@@ -1113,7 +1150,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2026,
-    "displayOrder": 17,
+    "displayOrder": 18,
     "title": "NovaGraph: Interactive Graph Analytics, Locally in the Browser",
     "authors": [
       "Ziyao Lu",
@@ -1159,7 +1196,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2026,
-    "displayOrder": 18,
+    "displayOrder": 19,
     "title": "HyFin: An LLM-Driven Platform for Hybrid Text-and-Table Financial Report Analysis",
     "authors": [
       "Runze Tian",
@@ -1230,7 +1267,7 @@
     "type": "conference",
     "status": "published",
     "year": 2026,
-    "displayOrder": 19,
+    "displayOrder": 20,
     "title": "ESG Reporting Lifecycle Management with Large Language Models and AI Agents",
     "authors": [
       "Thong Hoang",
@@ -1289,7 +1326,7 @@
     "type": "journal",
     "status": "published",
     "year": 2026,
-    "displayOrder": 20,
+    "displayOrder": 21,
     "title": "Gendered Self-Presentation in the Construction Industry: Insights from LinkedIn Narratives and In-Depth Interviews",
     "authors": [
       "Diya Yan",
@@ -1330,7 +1367,7 @@
     "type": "journal",
     "status": "published",
     "year": 2026,
-    "displayOrder": 21,
+    "displayOrder": 22,
     "title": "Career Progression to Top Management: Gender Differences Across Managerial Stages in the Construction Industry",
     "authors": [
       "Diya Yan",
@@ -1373,7 +1410,7 @@
     "type": "journal",
     "status": "published",
     "year": 2026,
-    "displayOrder": 22,
+    "displayOrder": 23,
     "title": "Improving Access to Building Licensing Information in Australia: Design and Development of a Graph-Based Retrieval-Augmented Generation (RAG) Artificial Intelligence (AI) System",
     "authors": [
       "Diya Yan",
@@ -1420,7 +1457,7 @@
     "type": "journal",
     "status": "published",
     "year": 2026,
-    "displayOrder": 23,
+    "displayOrder": 24,
     "title": "Pathways to Leadership in the Australian Construction Industry: A Comparative Social Network Analysis Using LinkedIn Profiles",
     "authors": [
       "Diya Yan",
@@ -1462,7 +1499,7 @@
     "type": "conference",
     "status": "published",
     "year": 2026,
-    "displayOrder": 24,
+    "displayOrder": 25,
     "title": "ForexAgent: Identifying Trading Strategies in Forex Markets with Large Language Models",
     "authors": [
       "Xin Shu",
@@ -1503,7 +1540,7 @@
     "type": "conference",
     "status": "published",
     "year": 2026,
-    "displayOrder": 25,
+    "displayOrder": 26,
     "title": "Building Futures: LLM-Guided Career Pathways for Australia's Construction Graduates",
     "authors": [
       "Yi Ding",
@@ -1545,7 +1582,7 @@
     "type": "conference",
     "status": "published",
     "year": 2026,
-    "displayOrder": 26,
+    "displayOrder": 27,
     "title": "OntoMetric: An Ontology-Driven LLM-Assisted Framework for Automated ESG Metric Knowledge Graph Generation",
     "authors": [
       "Mingqin Yu",
@@ -1590,7 +1627,7 @@
     "type": "conference",
     "status": "published",
     "year": 2026,
-    "displayOrder": 27,
+    "displayOrder": 28,
     "title": "MAPI: Measuring Prompt-Injection Propagation in Multi-Agent LLM Pipelines",
     "authors": [
       "Qingyu Yu",
@@ -1640,7 +1677,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2026,
-    "displayOrder": 28,
+    "displayOrder": 29,
     "title": "When Gender Becomes Visible: Benchmarking Fairness in LLM-Based Resume Screening",
     "authors": [
       "Yi Ding",
@@ -1676,7 +1713,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2026,
-    "displayOrder": 29,
+    "displayOrder": 30,
     "title": "Taxonomy-Guided Benchmarking of Jailbreak Robustness in Chinese Large Language Models",
     "authors": [
       "Yizhuo Li",
@@ -1727,7 +1764,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2026,
-    "displayOrder": 30,
+    "displayOrder": 31,
     "title": "Robust Forex Fraud Detection under Noisy Supervision via Label-Quality-Aware Learning",
     "authors": [
       "Xinru Cao",
@@ -1779,7 +1816,7 @@
     "type": "conference",
     "status": "published",
     "year": 2026,
-    "displayOrder": 31,
+    "displayOrder": 32,
     "title": "Development of a Prototype AI-Driven Career Guidance System for the Australian Construction Industry",
     "authors": [
       "Diya Yan",
@@ -1829,7 +1866,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2026,
-    "displayOrder": 32,
+    "displayOrder": 33,
     "title": "Predicting Women's Managerial Attainment in the Australian Construction Industry with Artificial Neural Networks: Evidence from LinkedIn Profiles",
     "authors": [
       "Diya Yan",
@@ -1859,7 +1896,7 @@
     "type": "workshop",
     "status": "published",
     "year": 2026,
-    "displayOrder": 33,
+    "displayOrder": 34,
     "title": "MineClaim: A Benchmark for LLM-Based ESG Claim Verification and Greenwashing Detection in Australian Mining Reports",
     "authors": [
       "Lujia Yang",
@@ -1913,7 +1950,7 @@
     "type": "journal",
     "status": "published",
     "year": 2026,
-    "displayOrder": 34,
+    "displayOrder": 35,
     "title": "YOLO-DSNet for Small Target Detection",
     "authors": [
       "Haokun Xu",
@@ -1949,43 +1986,6 @@
       "Responsible Data Intelligence"
     ],
     "bibtex": "@article{xu2026yolodsnet,\n  title = {YOLO-DSNet for Small Target Detection},\n  author = {Xu, Haokun and He, Huangleshuai and Zhi, Qike and Yang, Zhengyi and Han, Bocheng},\n  volume = {16},\n  issn = {2076-3417},\n  url = {http://dx.doi.org/10.3390/app16031493},\n  doi = {10.3390/app16031493},\n  number = {3},\n  journal = {Applied Sciences},\n  publisher = {MDPI AG},\n  year = {2026},\n  month = Feb,\n  pages = {1493}\n}"
-  },
-  {
-    "id": "li2026ownership",
-    "type": "conference",
-    "status": "accepted",
-    "year": 2026,
-    "displayOrder": 35,
-    "awardDisplayOrder": 13,
-    "title": "Ownership Tracing in AI Tutoring: Correcting Apparent Mastery with Source-of-Practice Evidence",
-    "authors": [
-      "Sichao Li",
-      "Weiyuan Wang",
-      "Sai Ma",
-      "Ye Wei",
-      "Zhengyi Yang"
-    ],
-    "venue": "ICDM 2026 Education Forum",
-    "venueUrl": "https://icdm2026.neu.edu.cn/CallforEducationForum/list.htm",
-    "hostVenue": {
-      "name": "IEEE International Conference on Data Mining",
-      "shortName": "ICDM",
-      "year": 2026,
-      "rankings": {
-        "core2023": "A*",
-        "icore2026": "A*",
-        "ccf": "B"
-      }
-    },
-    "award": "Distinguished Education Paper Award",
-    "tags": [
-      "Education",
-      "AI Tutoring",
-      "Learning Analytics"
-    ],
-    "researchAreas": [
-      "Data for Real-World Applications"
-    ]
   },
   {
     "id": "zhang2026bandit",
