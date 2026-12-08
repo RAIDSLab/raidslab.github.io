@@ -93,12 +93,13 @@
     "venueShort": "EuroSys",
     "venueUrl": "https://2027.eurosys.org/",
     "publisher": "Association for Computing Machinery (ACM)",
+    "arxiv": "2512.22838",
     "rankings": {
       "core2023": "A",
       "icore2026": "A",
       "ccf": "A"
     },
-    "abstract": "At billion scale, approximate nearest neighbor search (ANNS) often becomes an out-of-core problem: the full vector collection and index structures exceed memory capacity, making query performance dominated by SSD accesses and DRAM-SSD data movement. Existing systems struggle to strike a balance between accuracy and efficiency: physical-overlap methods replicate vectors or index entries across partitions, enlarging the SSD-resident index and incurring extra I/O; quantization-based methods reduce memory usage, but their approximate distances are less reliable and often require costly raw-vector reranking from SSD to preserve recall. We present GANNS (Graph-Abstraction ANNS), a hierarchical out-of-core ANNS engine that improves accuracy and I/O efficiency simultaneously. GANNS stores each cluster as a disjoint SSD partition with scale-aware indexes, while a memory-resident graph abstraction provides logical overlap before SSD access. During serving, GANNS uses query hotness and cluster priorities from the graph abstraction to prune low-value clusters and improve access locality. Across five datasets under strict memory constraints, GANNS delivers up to 17.2x higher QPS and 25.0x lower latency than state-of-the-art baselines, while preserving accuracy.",
+    "abstract": "At billion scale, approximate nearest neighbor search (ANNS) often becomes an out-of-core problem: the full vector collection and index structures exceed memory capacity, making query performance dominated by SSD accesses and DRAM-SSD data movement. Existing systems struggle to strike a balance between accuracy and efficiency: physical-overlap methods replicate vectors or index entries across partitions, enlarging the SSD-resident index and incurring extra I/O; quantization-based methods reduce memory usage, but their approximate distances are less reliable and often require costly raw-vector reranking from SSD to preserve recall. We present GANNS (Graph-Abstraction ANNS), a hierarchical out-of-core ANNS engine that improves accuracy and I/O efficiency simultaneously. GANNS stores each cluster as a disjoint SSD partition with scale-aware indexes, while a memory-resident graph abstraction provides logical overlap before SSD access. During serving, GANNS uses query hotness and cluster priorities from the graph abstraction to prune low-value clusters and improve access locality. Across five datasets under strict memory constraints, GANNS delivers representative QPS improvements of 2.0–4.7x over state-of-the-art baselines, while preserving accuracy.",
     "tags": [
       "ANNS",
       "Vector Search",
@@ -239,6 +240,7 @@
     "venueShort": "WSDM",
     "venueUrl": "https://www.wsdm-conference.org/2027/",
     "publisher": "Association for Computing Machinery (ACM)",
+    "arxiv": "2608.24812",
     "track": "Research",
     "rankings": {
       "core2023": "A",
@@ -732,6 +734,7 @@
     },
     "arxiv": "2601.08444",
     "url": "https://aclanthology.org/2026.emnlp-main.2197/",
+    "doi": "10.18653/2026.emnlp-main.2197",
     "pdf": "https://aclanthology.org/2026.emnlp-main.2197.pdf",
     "code": "https://github.com/yxw-11/TabGR",
     "abstract": "Table reasoning, a task to answer questions by reasoning over data presented in tables, is an important topic due to the prevalence of knowledge stored in tabular formats. Recent solutions use Large Language Models (LLMs) for their semantic understanding and reasoning capabilities. A common paradigm of such solutions linearizes tables to form plain texts that are served as input to LLMs. This paradigm has critical issues. It requires LLMs to infer row-column-cell relations from serialized inputs, makes evidence paths harder to trace, and is subject to the \"lost-in-the-middle\" issue. To address these issues, we propose Table Graph Reasoner (TabGR), a model that represents tables as an Attributed Table Graph (ATG) without task-specific training. The ATG explicitly preserves row-column-cell structure while enabling graph-based reasoning over traceable evidence paths. We further propose a Question-Guided Personalized PageRank (QG-PPR) mechanism to rerank tabular data and mitigate the lost-in-the-middle issue. Extensive experiments across multiple table reasoning benchmarks show that TabGR consistently outperforms state-of-the-art models by up to 9.7% in accuracy.",
@@ -753,7 +756,7 @@
       "Zhengyi Yang": "University of New South Wales",
       "Jianzhong Qi": "University of Melbourne"
     },
-    "bibtex": "@inproceedings{wang2026beyond,\n  title = {Beyond Linearization: Attributed Table Graphs for Table Reasoning},\n  author = {Wang, Yuxiang and Gan, Junhao and Gao, Shengxiang and Ye, Shenghao and Yang, Zhengyi and Qi, Jianzhong},\n  editor = {Lee, Hung-Yi and Dev, Sunipa and Li, Jessy and Elliott, Desmond},\n  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  month = oct,\n  year = {2026},\n  address = {Budapest, Hungary},\n  publisher = {Association for Computational Linguistics},\n  url = {https://aclanthology.org/2026.emnlp-main.2197/},\n  pages = {49955--49974},\n  ISBN = {979-8-89176-459-0}\n}"
+    "bibtex": "@inproceedings{wang2026beyond,\n  title = {Beyond Linearization: Attributed Table Graphs for Table Reasoning},\n  author = {Wang, Yuxiang and Gan, Junhao and Gao, Shengxiang and Ye, Shenghao and Yang, Zhengyi and Qi, Jianzhong},\n  editor = {Lee, Hung-Yi and Dev, Sunipa and Li, Jessy and Elliott, Desmond},\n  booktitle = {Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  month = oct,\n  year = {2026},\n  address = {Budapest, Hungary},\n  publisher = {Association for Computational Linguistics},\n  url = {https://aclanthology.org/2026.emnlp-main.2197/},\n  doi = {10.18653/2026.emnlp-main.2197},\n  pages = {49955--49974},\n  ISBN = {979-8-89176-459-0}\n}"
   },
   {
     "id": "liu2026hypersu",
@@ -808,6 +811,7 @@
     },
     "arxiv": "2606.28351",
     "url": "https://aclanthology.org/2026.findings-emnlp.1058/",
+    "doi": "10.18653/2026.findings-emnlp.1058",
     "pdf": "https://aclanthology.org/2026.findings-emnlp.1058.pdf",
     "code": "https://github.com/RAIDSLab/HyperSU",
     "abstract": "Recent Hypergraph-based retrieval-augmented generation (HyperRAG) methods use hyperedges to connect multiple entities simultaneously, enabling more efficient multi-entity evidence organization than pairwise graph structures. However, existing HyperRAG methods often rely on LLM-generated summaries to construct hyperedges, which can introduce hallucinations while also incurring high indexing costs. In addition, during retrieval, existing methods typically rely on either one-hop neighbor expansion or PageRank diffusion. The former may miss useful multi-hop evidence, while the latter can suffer from uncontrolled propagation over excessive hub nodes, leading to semantic drift and noisy reasoning chains. To address these challenges, we propose HyperSU, a novel hypergraph-based RAG framework featuring semantic-unit hyperedges and clue-guided bidirectional retrieval. During construction, HyperSU formulates hyperedge construction as an entity-aware minimum-description-length (MDL) optimization problem, inducing source-grounded semantic-unit hyperedges that balance sentence-level semantic coherence and entity compactness. It then constructs a hypergraph by modeling each semantic unit as a hyperedge over its co-mentioned entities. During retrieval, HyperSU performs clue-guided bidirectional expansion over the semantic-unit hypergraph, enabling both multi-hop evidence discovery and evidence-anchored noise reduction. Experiments show that HyperSU consistently improves answer accuracy over standard, graph-based, and hypergraph-based RAG baselines, raising average accuracy on GraphRAG-Bench by 5.5 points over the strongest baseline (68.7 vs. 63.2), with larger gains on reasoning-intensive tasks, where the relative improvement reaches 14.1%. Our code is available at https://github.com/RAIDSLab/HyperSU.",
@@ -821,7 +825,7 @@
     "researchAreas": [
       "Responsible Data Intelligence"
     ],
-    "bibtex": "@inproceedings{liu2026hypersu,\n  title = {{H}yper{SU}: Corpus-Driven Semantic-Unit Hypergraph for Retrieval-Augmented Generation},\n  author = {Liu, Jiate and Chen, Liuyi and Yang, Zhengyi and He, Chuan and Ju, Mingchen and Han, Bocheng and Liu, Ruyi and Zhou, Xu},\n  editor = {Lee, Hung-Yi and Dev, Sunipa and Li, Jessy and Elliott, Desmond},\n  booktitle = {Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026},\n  month = oct,\n  year = {2026},\n  address = {Budapest, Hungary},\n  publisher = {Association for Computational Linguistics},\n  url = {https://aclanthology.org/2026.findings-emnlp.1058/},\n  pages = {22399--22424},\n  ISBN = {979-8-89176-462-0}\n}"
+    "bibtex": "@inproceedings{liu2026hypersu,\n  title = {{H}yper{SU}: Corpus-Driven Semantic-Unit Hypergraph for Retrieval-Augmented Generation},\n  author = {Liu, Jiate and Chen, Liuyi and Yang, Zhengyi and He, Chuan and Ju, Mingchen and Han, Bocheng and Liu, Ruyi and Zhou, Xu},\n  editor = {Lee, Hung-Yi and Dev, Sunipa and Li, Jessy and Elliott, Desmond},\n  booktitle = {Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026},\n  month = oct,\n  year = {2026},\n  address = {Budapest, Hungary},\n  publisher = {Association for Computational Linguistics},\n  url = {https://aclanthology.org/2026.findings-emnlp.1058/},\n  doi = {10.18653/2026.findings-emnlp.1058},\n  pages = {22399--22424},\n  ISBN = {979-8-89176-462-0}\n}"
   },
   {
     "id": "huang2026bcce",
@@ -3840,59 +3844,6 @@
       "Wenjie Zhang": "University of New South Wales"
     },
     "bibtex": "@misc{ding2025euleresg,\n  title = {EulerESG: Automating ESG Disclosure Analysis with LLMs},\n  author = {Yi Ding and Xushuo Tang and Zhengyi Yang and Wenqian Zhang and Simin Wu and Yuxin Huang and Lingjing Lan and Weiyuan Li and Yin Chen and Mingchen Ju and Wenke Yang and Thong Hoang and Mykhailo Klymenko and Xiwei Xu and Wenjie Zhang},\n  year = {2025},\n  eprint = {2511.21712},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  url = {https://arxiv.org/abs/2511.21712}\n}"
-  },
-  {
-    "id": "huan2025orchann",
-    "type": "preprint",
-    "status": "preprint",
-    "year": 2025,
-    "displayOrder": 28,
-    "title": "OrchANN: A Unified I/O Orchestration Framework for Skewed Out-of-Core Vector Search",
-    "authors": [
-      "Chengying Huan",
-      "Lizheng Chen",
-      "Zhengyi Yang",
-      "Shaonan Ma",
-      "Rong Gu",
-      "Renjie Yao",
-      "Zhibin Wang",
-      "Mingxing Zhang",
-      "Fang Xi",
-      "Jie Tao",
-      "Gang Zhang",
-      "Guihai Chen",
-      "Chen Tian"
-    ],
-    "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
-    "arxiv": "2512.22838",
-    "abstract": "Approximate nearest neighbor search (ANNS) at billion scale is fundamentally an out-of-core problem: vectors and indexes live on SSD, so performance is dominated by I/O rather than compute. Under skewed semantic embeddings, existing out-of-core systems break down: a uniform local index mismatches cluster scales, static routing misguides queries and inflates the number of probed partitions, and pruning is incomplete at the cluster level and lossy at the vector level, triggering \"fetch-to-discard\" reranking on raw vectors. We present OrchANN, an out-of-core ANNS engine that uses an I/O orchestration model for unified I/O governance along the route-access-verify pipeline. OrchANN selects a heterogeneous local index per cluster via offline auto-profiling, maintains a query-aware in-memory navigation graph that adapts to skewed workloads, and applies multi-level pruning with geometric bounds to filter both clusters and vectors before issuing SSD reads. Across five standard datasets under strict out-of-core constraints, OrchANN outperforms four baselines including DiskANN, Starling, SPANN, and PipeANN in both QPS and latency while reducing SSD accesses. Furthermore, OrchANN delivers up to 17.2x higher QPS and 25.0x lower latency than competing systems without sacrificing accuracy.",
-    "tags": [
-      "ANNS",
-      "Vector Search",
-      "Out-of-Core",
-      "Storage",
-      "I/O"
-    ],
-    "researchAreas": [
-      "Scalable Data Systems"
-    ],
-    "authorAffiliations": {
-      "Chengying Huan": "Nanjing University",
-      "Lizheng Chen": "Nanjing University",
-      "Zhengyi Yang": "University of New South Wales",
-      "Shaonan Ma": "9#AISoft (QiyuanLab)",
-      "Rong Gu": "Nanjing University",
-      "Renjie Yao": "Nanjing University",
-      "Zhibin Wang": "Nanjing University",
-      "Mingxing Zhang": "Tsinghua University",
-      "Fang Xi": "9#AISoft (QiyuanLab)",
-      "Jie Tao": "Ltd.",
-      "Gang Zhang": "Ltd.",
-      "Guihai Chen": "Nanjing University",
-      "Chen Tian": "Nanjing University"
-    },
-    "bibtex": "@misc{huan2025orchann,\n  title = {OrchANN: A Unified I/O Orchestration Framework for Skewed Out-of-Core Vector Search},\n  author = {Chengying Huan and Lizheng Chen and Zhengyi Yang and Shaonan Ma and Rong Gu and Renjie Yao and Zhibin Wang and Mingxing Zhang and Fang Xi and Jie Tao and Gang Zhang and Guihai Chen and Chen Tian},\n  year = {2025},\n  eprint = {2512.22838},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.DB},\n  url = {https://arxiv.org/abs/2512.22838}\n}"
   },
   {
     "id": "huan2025scaling",
