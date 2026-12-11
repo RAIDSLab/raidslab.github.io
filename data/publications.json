@@ -2,7 +2,7 @@
   {
     "id": "wang2027fenwalker",
     "type": "conference",
-    "status": "accepted",
+    "status": "published",
     "year": 2027,
     "displayOrder": 1,
     "title": "FenWalker: Towards FPGA Accelerated Dynamic Graph Random Walks on Massive Graphs",
@@ -40,6 +40,7 @@
       "icore2026": "A*",
       "ccf": "A"
     },
+    "doi": "10.1145/3856344",
     "abstract": "Dynamic Graph Random Walk (DGRW) is a fundamental yet computationally intensive task for analyzing large-scale graphs. A critical challenge lies in performing DGRW efficiently on dynamically changing graphs, where existing systems often struggle to simultaneously achieve high-throughput queries, online updates, and low memory overhead. This paper explores the potential of FPGA to tackle this problem, leveraging their inherent capabilities for hardware customization to implement fine-grained pipelines and optimized memory access. Specifically, we propose FenWalker, an FPGA-based DGRW accelerator designed for large-scale dynamically changing graphs. From the algorithmic perspective, we introduce a novel sampling method based on the Fenwick tree data structure. This method reduces the sampling complexity to O(log d) and the dynamic update complexity to O(log d) with small memory overhead, where d is the degree of the given vertex. From an architectural perspective, we devise a deeply pipelined hardware architecture with co-optimized on-chip and off-chip memory management, designed to maximize parallelism and fully exploit available memory bandwidth. Experiments on diverse datasets using representative DGRW algorithms show FenWalker achieves query speedups of up to 19.7x, 14.3x, and 605.3x over the state-of-the-art FPGA, GPU, and CPU implementations, respectively. Additionally, it attains up to 21.2x higher update throughput than the state-of-the-art FPGA accelerator.",
     "tags": [
       "Graph",
@@ -49,7 +50,8 @@
     ],
     "researchAreas": [
       "Scalable Data Systems"
-    ]
+    ],
+    "bibtex": "@article{wang2027fenwalker,\n  title = {FenWalker: Towards FPGA Accelerated Dynamic Graph Random Walks on Massive Graphs},\n  author = {Wang, Li and Huan, Chengying and Yang, Zhengyi and Su, Yi and Wang, Pinhuan and Chen, Xinyu and Gu, Rong and Wang, Zhibin and Chen, Guihai and Tian, Chen},\n  journal = {Proceedings of the ACM on Management of Data},\n  volume = {4},\n  number = {6},\n  pages = {1--28},\n  year = {2026},\n  month = dec,\n  publisher = {Association for Computing Machinery (ACM)},\n  issn = {2836-6573},\n  doi = {10.1145/3856344},\n  url = {https://doi.org/10.1145/3856344}\n}"
   },
   {
     "id": "chen2027ganns",
