@@ -2511,55 +2511,6 @@
     "bibtex": "@misc{sun2026rahc,\n  title = {RAHC: Rule-Augmented Hyper-Relational Knowledge Graph Completion for Materials Synthesis},\n  author = {Jiawei Sun and Sijia Xu and Zihan Chen and Zhengyi Yang},\n  year = {2026},\n  eprint = {2611.04809},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.AI},\n  url = {https://arxiv.org/abs/2611.04809}\n}"
   },
   {
-    "id": "yan2025becoming",
-    "type": "conference",
-    "status": "published",
-    "year": 2026,
-    "displayOrder": 49,
-    "title": "Becoming Leaders in the Australian Construction Industry: A Machine Learning Analysis of LinkedIn Profiles",
-    "authors": [
-      "Diya Yan",
-      "Yi Ding",
-      "Riza Yosia Sunindijo",
-      "Cynthia Changxin Wang",
-      "Zhengyi Yang"
-    ],
-    "correspondingAuthors": [
-      "Diya Yan"
-    ],
-    "venue": "48th Australasian Universities Building Education Association (AUBEA 2025) International Conference",
-    "venueShort": "AUBEA 2025",
-    "venueUrl": "https://iopscience.iop.org/issue/1755-1315/1673/1",
-    "pdf": "https://iopscience.iop.org/article/10.1088/1755-1315/1673/1/012005/pdf",
-    "tags": [
-      "Construction",
-      "Gender",
-      "Diversity",
-      "Machine Learning"
-    ],
-    "researchAreas": [
-      "Data for Real-World Applications"
-    ],
-    "authorAffiliations": {
-      "Diya Yan": "University of New South Wales",
-      "Yi Ding": "University of New South Wales",
-      "Riza Yosia Sunindijo": "University of New South Wales",
-      "Cynthia Changxin Wang": "University of New South Wales",
-      "Zhengyi Yang": "University of New South Wales; University of Sydney"
-    },
-    "abstract": "As one of the most male-dominated industries in Australia, the construction industry should strive for a more inclusive and socially sustainable future, where leadership opportunities are accessible to diverse talent. While existing research has identified some barriers to career progression in construction through traditional survey and interview methods, this study aims to apply machine learning algorithms to investigate the role of gender in attaining managerial positions based on 3190 LinkedIn profiles. The classification algorithms, including Decision Trees, Ensemble Trees, and Neural Networks, were compared to determine the best-performing model. Then, the six adopted features, which relate to gender, work experience, educational background, and professional visibility, were ranked based on their contribution to the model's accuracy. Surprisingly, the results revealed that gender, often assumed to play a key role in career progression, was a non-contributing feature in the model. In contrast, the current company size, number of followers, and total duration of work experience emerged as significant predictors of higher managerial levels. These findings challenge gender assumptions and underscore the need for targeted strategies to enhance networking and visibility for supporting career advancement in the construction industry. This study contributes to the theoretical understanding of career progression by using a large-scale, data-driven machine learning approach. The results call for future studies to investigate predictors specific to career progressions and offer practical implications for fostering equitable and inclusive career pathways in the industry.",
-    "publisher": "IOP Publishing",
-    "doi": "10.1088/1755-1315/1673/1/012005",
-    "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1673/1/012005",
-    "volume": "1673",
-    "issue": "1",
-    "articleNumber": "012005",
-    "rankings": {
-      "era2010": "B"
-    },
-    "bibtex": "@article{yan2025becoming,\n  title = {Becoming Leaders in the Australian Construction Industry: A Machine Learning Analysis of LinkedIn Profiles},\n  author = {Yan, Diya and Ding, Yi and Sunindijo, Riza Yosia and Wang, Cynthia Changxin and Yang, Zhengyi},\n  journal = {IOP Conference Series: Earth and Environmental Science},\n  volume = {1673},\n  number = {1},\n  pages = {012005},\n  year = {2026},\n  publisher = {IOP Publishing},\n  doi = {10.1088/1755-1315/1673/1/012005},\n  url = {https://iopscience.iop.org/article/10.1088/1755-1315/1673/1/012005}\n}"
-  },
-  {
     "id": "zhang2026agnostic",
     "type": "preprint",
     "status": "preprint",
@@ -3787,6 +3738,55 @@
       "Scalable Data Systems"
     ],
     "bibtex": "@article{chen2025recent,\n  title = {Recent Advances in Efficient Dynamic Graph Processing},\n  author = {Chen, Zi and Liang, Keke and Yuan, Long and Zhang, Wenjie and Yang, Zhengyi},\n  volume = {15},\n  issn = {2076-3417},\n  url = {http://dx.doi.org/10.3390/app15116003},\n  doi = {10.3390/app15116003},\n  number = {11},\n  journal = {Applied Sciences},\n  publisher = {MDPI AG},\n  year = {2025},\n  month = May,\n  pages = {6003}\n}"
+  },
+  {
+    "id": "yan2025becoming",
+    "type": "conference",
+    "status": "published",
+    "year": 2025,
+    "displayOrder": 26,
+    "title": "Becoming Leaders in the Australian Construction Industry: A Machine Learning Analysis of LinkedIn Profiles",
+    "authors": [
+      "Diya Yan",
+      "Yi Ding",
+      "Riza Yosia Sunindijo",
+      "Cynthia Changxin Wang",
+      "Zhengyi Yang"
+    ],
+    "correspondingAuthors": [
+      "Diya Yan"
+    ],
+    "venue": "48th Australasian Universities Building Education Association (AUBEA 2025) International Conference",
+    "venueShort": "AUBEA 2025",
+    "venueUrl": "https://iopscience.iop.org/issue/1755-1315/1673/1",
+    "pdf": "https://iopscience.iop.org/article/10.1088/1755-1315/1673/1/012005/pdf",
+    "tags": [
+      "Construction",
+      "Gender",
+      "Diversity",
+      "Machine Learning"
+    ],
+    "researchAreas": [
+      "Data for Real-World Applications"
+    ],
+    "authorAffiliations": {
+      "Diya Yan": "University of New South Wales",
+      "Yi Ding": "University of New South Wales",
+      "Riza Yosia Sunindijo": "University of New South Wales",
+      "Cynthia Changxin Wang": "University of New South Wales",
+      "Zhengyi Yang": "University of New South Wales; University of Sydney"
+    },
+    "abstract": "As one of the most male-dominated industries in Australia, the construction industry should strive for a more inclusive and socially sustainable future, where leadership opportunities are accessible to diverse talent. While existing research has identified some barriers to career progression in construction through traditional survey and interview methods, this study aims to apply machine learning algorithms to investigate the role of gender in attaining managerial positions based on 3190 LinkedIn profiles. The classification algorithms, including Decision Trees, Ensemble Trees, and Neural Networks, were compared to determine the best-performing model. Then, the six adopted features, which relate to gender, work experience, educational background, and professional visibility, were ranked based on their contribution to the model's accuracy. Surprisingly, the results revealed that gender, often assumed to play a key role in career progression, was a non-contributing feature in the model. In contrast, the current company size, number of followers, and total duration of work experience emerged as significant predictors of higher managerial levels. These findings challenge gender assumptions and underscore the need for targeted strategies to enhance networking and visibility for supporting career advancement in the construction industry. This study contributes to the theoretical understanding of career progression by using a large-scale, data-driven machine learning approach. The results call for future studies to investigate predictors specific to career progressions and offer practical implications for fostering equitable and inclusive career pathways in the industry.",
+    "publisher": "IOP Publishing",
+    "doi": "10.1088/1755-1315/1673/1/012005",
+    "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1673/1/012005",
+    "volume": "1673",
+    "issue": "1",
+    "articleNumber": "012005",
+    "rankings": {
+      "era2010": "B"
+    },
+    "bibtex": "@article{yan2025becoming,\n  title = {Becoming Leaders in the Australian Construction Industry: A Machine Learning Analysis of LinkedIn Profiles},\n  author = {Yan, Diya and Ding, Yi and Sunindijo, Riza Yosia and Wang, Cynthia Changxin and Yang, Zhengyi},\n  journal = {IOP Conference Series: Earth and Environmental Science},\n  volume = {1673},\n  number = {1},\n  pages = {012005},\n  year = {2026},\n  publisher = {IOP Publishing},\n  doi = {10.1088/1755-1315/1673/1/012005},\n  url = {https://iopscience.iop.org/article/10.1088/1755-1315/1673/1/012005}\n}"
   },
   {
     "id": "ding2025euleresg",
