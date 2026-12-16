@@ -1,10 +1,47 @@
 [
   {
+    "id": "yuan2026higherorder",
+    "type": "book",
+    "status": "accepted",
+    "year": 2027,
+    "displayOrder": 1,
+    "title": "Higher-Order Graph Analytics: Models, Algorithms and Applications",
+    "authors": [
+      "Long Yuan",
+      "Zhengyi Yang",
+      "Wenjie Zhang"
+    ],
+    "correspondingAuthors": [
+      "Zhengyi Yang"
+    ],
+    "authorAffiliations": {
+      "Long Yuan": "Wuhan University of Technology",
+      "Zhengyi Yang": "University of Sydney",
+      "Wenjie Zhang": "University of New South Wales"
+    },
+    "venue": "Data Analytics",
+    "venueUrl": "https://link.springer.com/book/9789819256549",
+    "publisher": "Springer Singapore",
+    "isbn": "978-981-92-5654-9",
+    "eisbn": "978-981-92-5655-6",
+    "note": "Forthcoming; hardcover and eBook publication scheduled for 24 May 2027.",
+    "abstract": "This book presents a systematic guide to higher-order graph analytics across heterogeneous information networks, temporal graphs, multilayer graphs, and hypergraphs. It connects foundational models and problem formulations with algorithms and real-world applications, covering tasks such as centrality, community detection, cohesive subgraph analysis, traversal, and pattern matching.",
+    "tags": [
+      "Graph",
+      "HIN",
+      "Temporal",
+      "Hypergraph"
+    ],
+    "researchAreas": [
+      "Scalable Data Systems"
+    ]
+  },
+  {
     "id": "wang2027fenwalker",
     "type": "conference",
     "status": "published",
     "year": 2027,
-    "displayOrder": 1,
+    "displayOrder": 2,
     "title": "FenWalker: Towards FPGA Accelerated Dynamic Graph Random Walks on Massive Graphs",
     "authors": [
       "Li Wang",
@@ -58,7 +95,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2027,
-    "displayOrder": 2,
+    "displayOrder": 3,
     "title": "Beyond Overlap: Hierarchical Graph Abstraction for Out-of-Core Vector Search",
     "authors": [
       "Lizheng Chen",
@@ -117,7 +154,7 @@
     "type": "conference",
     "status": "published",
     "year": 2027,
-    "displayOrder": 3,
+    "displayOrder": 4,
     "title": "PTIL: Partitioned Tree-Cover Interval Labeling for Restricted-Domain Reachability Queries",
     "authors": [
       "Huangleshuai He",
@@ -168,7 +205,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2027,
-    "displayOrder": 4,
+    "displayOrder": 5,
     "title": "ECHO: Decoding Answers, Not Programs, for Knowledge Base Question Answering",
     "authors": [
       "Jiate Liu",
@@ -218,7 +255,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2027,
-    "displayOrder": 5,
+    "displayOrder": 6,
     "title": "MDTE: Minority-Aware Diffusion over Temporal Edge Events for Imbalanced Node Classification",
     "authors": [
       "Zelong Zhou",
@@ -259,43 +296,6 @@
     ],
     "researchAreas": [
       "Responsible Data Intelligence"
-    ]
-  },
-  {
-    "id": "yuan2026higherorder",
-    "type": "book",
-    "status": "accepted",
-    "year": 2027,
-    "displayOrder": 6,
-    "title": "Higher-Order Graph Analytics: Models, Algorithms and Applications",
-    "authors": [
-      "Long Yuan",
-      "Zhengyi Yang",
-      "Wenjie Zhang"
-    ],
-    "correspondingAuthors": [
-      "Zhengyi Yang"
-    ],
-    "authorAffiliations": {
-      "Long Yuan": "Wuhan University of Technology",
-      "Zhengyi Yang": "University of Sydney",
-      "Wenjie Zhang": "University of New South Wales"
-    },
-    "venue": "Data Analytics",
-    "venueUrl": "https://link.springer.com/book/9789819256549",
-    "publisher": "Springer Singapore",
-    "isbn": "978-981-92-5654-9",
-    "eisbn": "978-981-92-5655-6",
-    "note": "Forthcoming; hardcover and eBook publication scheduled for 24 February 2027.",
-    "abstract": "This book presents a systematic guide to higher-order graph analytics across heterogeneous information networks, temporal graphs, multilayer graphs, and hypergraphs. It connects foundational models and problem formulations with algorithms and real-world applications, covering tasks such as centrality, community detection, cohesive subgraph analysis, traversal, and pattern matching.",
-    "tags": [
-      "Graph",
-      "HIN",
-      "Temporal",
-      "Hypergraph"
-    ],
-    "researchAreas": [
-      "Scalable Data Systems"
     ]
   },
   {
@@ -1353,6 +1353,7 @@
     },
     "doi": "10.1061/JCEMD4.COENG-17771",
     "pdf": "https://ascelibrary.org/doi/pdf/10.1061/JCEMD4.COENG-17771",
+    "abstract": "This study examines how construction managers describe their professional achievements. The researchers combined interviews with an analysis of 4,493 LinkedIn profile summaries, using keyword rules and a large language model to identify patterns in how managers presented their experience. Women were significantly less likely than men to highlight concrete results and accomplishments in their summaries.",
     "tags": [
       "Construction",
       "Gender",
@@ -1526,6 +1527,7 @@
     "venueUrl": "https://www.bigcomputing.org/",
     "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
     "doi": "10.1109/BigComp68355.2026.00019",
+    "abstract": "ForexAgent uses large language models to identify trading strategies such as Martingale and Kelly from foreign exchange account histories. The authors replay trading strategies on historical prices to generate labeled data, then compare prompts containing raw trades with prompts summarizing trading behavior. ForexAgent achieves a macro F1 score of up to 94.6%. Compact prompts and raw trade logs often outperform more detailed feature descriptions.",
     "tags": [
       "Finance",
       "Trading",
@@ -1569,6 +1571,7 @@
     "venueUrl": "https://www.bigcomputing.org/",
     "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
     "doi": "10.1109/BigComp68355.2026.00075",
+    "abstract": "BUILDER helps construction graduates in Australia explore occupations and plan their training. It compares a graduate's CV and preferences with job requirements drawn from more than 100 sources. A large language model interprets the information, and rules check prerequisites. The system explains each recommendation, identifies qualification gaps and suggests alternative routes to develop the required skills.",
     "tags": [
       "Construction",
       "Application",
@@ -1713,7 +1716,7 @@
   {
     "id": "li2026taxonomy",
     "type": "conference",
-    "status": "accepted",
+    "status": "published",
     "year": 2026,
     "displayOrder": 30,
     "title": "Taxonomy-Guided Benchmarking of Jailbreak Robustness in Chinese Large Language Models",
@@ -1733,6 +1736,7 @@
     "venueShort": "ADC",
     "venueUrl": "https://adc-conference.github.io/2026/",
     "publisher": "Springer",
+    "doi": "10.1007/978-981-92-9108-3_35",
     "track": "Research",
     "rankings": {
       "core2023": "Australasian B",
@@ -1759,15 +1763,16 @@
       "Bocheng Han": "Vecton AI",
       "Yi Ding": "Holodata Pty Ltd",
       "Zhengyi Yang": "The University of Sydney"
-    }
+    },
+    "bibtex": "@inproceedings{li2026taxonomy,\n  title = {Taxonomy-Guided Benchmarking of Jailbreak Robustness in Chinese Large Language Models},\n  author = {Li, Yizhuo and He, Huangleshuai and Wang, Weiyuan and Yang, Wenke and Tang, Yifu and Yang, Zihan and Ju, Mingchen and Han, Bocheng and Ding, Yi and Yang, Zhengyi},\n  editor = {Wang, Weiqing and Nguyen, Thanh Tam and Zheng, Kai and Zhou, Alexander and Choudhury, Farhana},\n  booktitle = {Databases Theory and Applications},\n  year = {2027},\n  publisher = {Springer Nature Singapore},\n  address = {Singapore},\n  pages = {473--486},\n  isbn = {978-981-92-9108-3},\n  doi = {10.1007/978-981-92-9108-3_35}\n}"
   },
   {
     "id": "cao2026robust",
     "type": "conference",
-    "status": "accepted",
+    "status": "published",
     "year": 2026,
     "displayOrder": 31,
-    "title": "Robust Forex Fraud Detection under Noisy Supervision via Label-Quality-Aware Learning",
+    "title": "Robust Forex Fraud Detection Under Noisy Supervision via Label-Quality-Aware Learning",
     "authors": [
       "Xinru Cao",
       "Xiaofei Yuan",
@@ -1785,11 +1790,13 @@
     "venueShort": "ADC",
     "venueUrl": "https://adc-conference.github.io/2026/",
     "publisher": "Springer",
+    "doi": "10.1007/978-981-92-9108-3_34",
     "track": "Research",
     "rankings": {
       "core2023": "Australasian B",
       "icore2026": "Australasian B"
     },
+    "abstract": "Fraud labels in foreign exchange trading can be unreliable because they depend on screening rules and expert review. This study combines out-of-fold predictions from a random forest with Confident Learning to estimate the quality of each training label. Experiments on real transaction data show that reducing the weight of suspect labels restores detection performance more consistently than removing or relabeling them. The approach also improves performance on the original labels.",
     "tags": [
       "Finance",
       "Fraud",
@@ -1811,7 +1818,8 @@
       "Hualong Lin": "Sigma Trading Management",
       "Guanfeng Liu": "Macquarie University",
       "Zhengyi Yang": "The University of Sydney"
-    }
+    },
+    "bibtex": "@inproceedings{cao2026robust,\n  title = {Robust Forex Fraud Detection Under Noisy Supervision via Label-Quality-Aware Learning},\n  author = {Cao, Xinru and Yuan, Xiaofei and Wang, Weiyuan and Yu, Jianke and Tang, Yifu and Yang, Zihan and Shu, Xin and Gu, Ye and Lin, Hualong and Liu, Guanfeng and Yang, Zhengyi},\n  editor = {Wang, Weiqing and Nguyen, Thanh Tam and Zheng, Kai and Zhou, Alexander and Choudhury, Farhana},\n  booktitle = {Databases Theory and Applications},\n  year = {2027},\n  publisher = {Springer Nature Singapore},\n  address = {Singapore},\n  pages = {459--472},\n  isbn = {978-981-92-9108-3},\n  doi = {10.1007/978-981-92-9108-3_34}\n}"
   },
   {
     "id": "yan2026development",
@@ -2051,7 +2059,8 @@
       "Guanfeng Liu": "Macquarie University"
     },
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2606.29270",
+    "doi": "10.48550/arXiv.2606.29270",
     "arxiv": "2606.29270",
     "abstract": "Multi-Agent Debate (MAD) with Majority Voting is a dominant paradigm for improving LLM reasoning, yet its effectiveness rests on the Condorcet Jury Theorem's assumption of independent errors. Because contemporary LLMs share similar pretraining corpora, their errors are strongly correlated, causing the majority to systematically suppress correct minority opinions, a phenomenon we term Minority Truth. Through debates among three heterogeneous LLM agents on six benchmarks, we find that roughly one in four divergent cases has the minority holding the correct answer, yielding a 10-percentage-point theoretical recovery margin. We propose Minority Sentinel, a lightweight meta-classifier that extracts a multi-dimensional debate fingerprint from debate logs and trains a LightGBM model to decide when to overturn majority voting. Minority Sentinel achieves a stable Flip Precision of 81.2% with positive Net Gain across all six datasets and all 20 random seed trials, demonstrating that debate logs contain sufficient behavioral signals for a non-LLM classifier to reliably recover suppressed minorities without degrading system accuracy. The LLM-as-Judge baseline yields negative Net Gain despite higher recall, confirming that flip safety, not recovery volume, determines intervention value.",
     "tags": [
@@ -2100,7 +2109,8 @@
       "Zhengyi Yang": "University of Sydney"
     },
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2609.19654",
+    "doi": "10.48550/arXiv.2609.19654",
     "arxiv": "2609.19654",
     "abstract": "Travel-planning agents generate itineraries that may become infeasible after acceptance because of flight cancellations, hotel unavailability, or attraction closures. Revising these itineraries involves full replanning, classical plan repair, and LLM-based travel-agent revision, whose differing task formulations and evaluation protocols hinder comparison. We conduct a systematic empirical study using two TREK-derived benchmark sets: 500 single-disruption cases, including feasible and infeasible instances, and 200 feasible simultaneous compound-disruption cases. We compare LLM-Z3 full replanning, IPyHOPPER hierarchical repair, and an iTIMO local-revision adapter across effectiveness, plan stability, and computational cost. LLM-Z3 with Gemini achieved the highest observed compound-disruption success. IPyHOPPER nearly matched that configuration's single-disruption overall success, while preserving substantially more of the accepted itinerary on successful repairs. Successful hierarchical and local repairs made fewer edits and retained more accepted commitments than full replanning. Computational profiles differed: IPyHOPPER used no LLM inference, the evaluated LLM-Z3 adapter used compact one-call inference, and the iTIMO adapter consumed substantially more tokens. The study provides practical guidelines for balancing feasibility recovery, commitment preservation, and computational cost within evaluated settings.",
     "tags": [
@@ -2130,7 +2140,7 @@
       "Zhengyi Yang"
     ],
     "venue": "SSRN",
-    "venueUrl": "https://www.ssrn.com/",
+    "venueUrl": "https://ssrn.com/abstract=7429342",
     "doi": "10.2139/ssrn.7429342",
     "ssrn": "7429342",
     "abstract": "Large language models (LLMs) are being adopted as low-cost analysts of corporate disclosures, and recent studies report that they forecast adverse outcomes directly from filing text. We show that this apparent forecasting power is substantially an artefact of look-ahead bias, because the models were trained on text that already reports the outcomes they are asked to predict. Using 443 U.S. public-company bankruptcies from 2015 to 2026, each paired with a surviving firm and represented by the Risk Factors section of its last annual report before failure, we score every filing twice, once with the issuer named and once with all identifying detail removed. Naming raises the estimated 24-month default probability by 20 percentage points for firms that failed and lowers it by 7 points for survivors. Direct memory tests confirm the source, since the model can state the bankruptcy outcome for 64% of failed firms with no document in front of it. De-identifying the filing cuts measured discrimination from an area under the ROC curve of 0.97 to 0.84, and the surviving skill no longer significantly beats a conventional accounting and dictionary model. We provide a simple de-identification and memory-probe procedure that lets researchers and risk managers measure and remove this bias.",
@@ -2163,7 +2173,8 @@
       "Zhengyi Yang"
     ],
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2602.09030",
+    "doi": "10.48550/arXiv.2602.09030",
     "arxiv": "2602.09030",
     "abstract": "While data-driven weather models have achieved remarkable deterministic accuracy, they fundamentally rely on discrete-time mappings and closed-system assumptions, failing to capture the multi-scale continuous dynamics and thermodynamic openness of the atmosphere. To address these limitations, we propose UniPhy, a continuous-time non-Hermitian neural stochastic partial differential equation (SPDE) solver. Geometrically, we employ Riemannian-Clifford gauge transformations to flatten planetary heterogeneity, enabling globally consistent operations. Dynamically, we construct non-Hermitian biorthogonal spectral operators integrated with a global flux tracker to capture transient energy growth and open-system exchange. Computationally, by identifying the algebraic associativity of the analytic solution, we reformulate adaptive physical integration as a parallel prefix-sum problem, achieving log-linear sequence parallelism. UniPhy establishes a physically complete foundation model architecture that unifies geometric adaptivity, thermodynamic consistency, and computational efficiency. Our code is available at https://github.com/yrqUni/UniPhy.",
     "tags": [
@@ -2206,7 +2217,8 @@
       "Lu Qin": "University of Technology Sydney"
     },
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2606.21831",
+    "doi": "10.48550/arXiv.2606.21831",
     "arxiv": "2606.21831",
     "abstract": "Data systems are evolving from information infrastructure into decision infrastructure. Yet responsibility mechanisms have not kept pace: an output can be accurate or efficient while still lacking sufficient support, satisfied constraints, and actionability for responsible use. We propose RAIDS (Responsible and Intelligent Data System), a vision for data systems as responsible intelligent infrastructure. RAIDS treats responsibility not as post-hoc metadata, but as execution semantics for holistic data-to-decision and data mining pipelines. Its core abstraction is an operator-level responsibility contract: each operator exposes an output together with support, constraint, and actionability state under an explicit responsibility context, and these contracts compose across pipelines. These states capture whether an output is grounded, whether execution satisfies relevant limits, and which action modes are permissible. We introduce responsibility preservation as the organizing systems objective: responsibility state should remain sufficient as execution proceeds, or the system should repair, replan, escalate, refuse, or otherwise change course. We outline a BlueSky research agenda for RAIDS, spanning responsibility-preserving execution, responsibility-aware optimization, provenance, oversight, and evaluation.",
     "tags": [
@@ -2239,7 +2251,8 @@
       "Jianwei Wang"
     ],
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2605.29237",
+    "doi": "10.48550/arXiv.2605.29237",
     "arxiv": "2605.29237",
     "abstract": "Jailbreak attacks on large language models (LLMs) aim to induce LLMs to produce content that they are expected to refuse. Automated black-box jailbreak generation is especially important for safety evaluation, where the attacker observes only model outputs and needs to automatically search for effective adversarial prompts. Existing black-box jailbreak methods either depend on sample-wise heuristic search or leverage attack experience through accumulating strategy pools or method libraries, lacking a systematic organization and management of attack experience. To mitigate these drawbacks, we propose MemoAttack, a memory-driven black-box jailbreak framework with comprehensive attack memory modeling, evolution, and selection. Specifically, MemoAttack comprises three key designs: (1) Skill-Structured Memory Modeling, which abstracts accumulated attack experience into reusable skill-structured attack memory whose units pair attack skills with templates, evidence, and lifecycle state; (2) Lifecycle-Driven Memory Evolution, which evolves the memory through evidence-based probation, promotion, retirement, reactivation, elimination, and storage cleanup; and (3) Explore-Exploit Balanced Memory Selection, which balances reliable memory reuse with uncertainty-driven exploration via contextual Thompson Sampling. Experiments on AdvBench demonstrate that MemoAttack achieves an average attack success rate of 98.00%, outperforming the strongest baseline by 16.67 percentage points, while reducing request count by 45.9%. Moreover, MemoAttack continuously improves as memory accumulates over more samples.",
     "tags": [
@@ -2277,8 +2290,8 @@
       "Guanfeng Liu"
     ],
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
-    "arxiv": "2601.09717",
+    "venueUrl": "https://arxiv.org/abs/2601.09717v1",
+    "arxiv": "2601.09717v1",
     "code": "https://github.com/dommii1218/SALP-CG",
     "abstract": "Online medical consultations generate large volumes of conversational health data that often embed protected health information, requiring robust methods to classify data categories and assign risk levels in line with policies and practice. However, existing approaches lack unified standards and reliable automated methods to fulfill sensitivity classification for such conversational health data. This study presents a large language model-based extraction pipeline, SALP-CG, for classifying and grading privacy risks in online conversational health data. We concluded health-data classification and grading rules in accordance with GB/T 39725-2020. Combining few-shot guidance, JSON Schema constrained decoding, and deterministic high-risk rules, the backend-agnostic extraction pipeline achieves strong category compliance and reliable sensitivity across diverse LLMs. On the MedDialog-CN benchmark, models yields robust entity counts, high schema compliance, and accurate sensitivity grading, while the strongest model attains micro-F1=0.900 for maximum-level prediction. The category landscape stratified by sensitivity shows that Level 2-3 items dominate, enabling re-identification when combined; Level 4-5 items are less frequent but carry outsize harm. SALP-CG reliably helps classify categories and grading sensitivity in online conversational health data across LLMs, offering a practical method for health data governance. Code is available at https://github.com/dommii1218/SALP-CG.",
     "tags": [
@@ -2299,7 +2312,7 @@
       "Zhengyi Yang": "University of New South Wales",
       "Guanfeng Liu": "Macquarie University"
     },
-    "bibtex": "@misc{yan2026salpcg,\n  title = {SALP-CG: Standard-Aligned LLM Pipeline for Classifying and Grading Large Volumes of Online Conversational Health Data},\n  author = {Yiwei Yan and Hao Li and Hua He and Gong Kai and Zhengyi Yang and Guanfeng Liu},\n  year = {2026},\n  eprint = {2601.09717},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  url = {https://arxiv.org/abs/2601.09717}\n}"
+    "bibtex": "@misc{yan2026salpcg,\n  title = {SALP-CG: Standard-Aligned LLM Pipeline for Classifying and Grading Large Volumes of Online Conversational Health Data},\n  author = {Yiwei Yan and Hao Li and Hua He and Gong Kai and Zhengyi Yang and Guanfeng Liu},\n  year = {2026},\n  eprint = {2601.09717v1},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  url = {https://arxiv.org/abs/2601.09717v1}\n}"
   },
   {
     "id": "tang2026staying",
@@ -2307,7 +2320,7 @@
     "status": "preprint",
     "year": 2026,
     "displayOrder": 44,
-    "title": "Staying In Character: Perspective-Bounded Memory For Book-Based Role-Playing Agents",
+    "title": "Staying In Character: Role-Playing Agents with Perspective-Bounded Memory",
     "authors": [
       "Xushuo Tang",
       "Junhe Zhang",
@@ -2331,7 +2344,8 @@
       "Zhengyi Yang": "University of Sydney"
     },
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2606.25632",
+    "doi": "10.48550/arXiv.2606.25632",
     "arxiv": "2606.25632",
     "abstract": "Recent LLM role-playing systems build character agents from novels by extracting characters, scenes, and relations. Yet long-narrative role-playing suffers from two failures: Factual Overreach, where shared retrieval or parametric memory lets a character use facts outside its perspective, and Stylistic Monotony, where profile descriptions flatten a character into a fixed voice. To address these failures, we propose REVERIEMEM, a three-layer memory architecture for book-based character agents. The episodic layer stores first-person scene memories; the semantic layer stores visibility-tagged facts; and the personality layer stores situation-dependent speech and behaviour patterns. For evaluation, we construct KBF-QA, a 4,386-question benchmark over eight novels for testing knowledge boundaries. REVERIEMEM improves Knowledge Boundary Fidelity by 34.6 percentage points over the strongest prior method. On BOOKWORLD's five-dimension pairwise narrative protocol, REVERIEMEM achieves an approximately 79% win rate, suggesting that perspective-bounded memory improves both boundary fidelity and character-grounded narrative generation.",
     "tags": [
@@ -2342,7 +2356,7 @@
     "researchAreas": [
       "Responsible Data Intelligence"
     ],
-    "bibtex": "@misc{tang2026staying,\n  title = {Staying In Character: Perspective-Bounded Memory For Book-Based Role-Playing Agents},\n  author = {Xushuo Tang and Junhe Zhang and Zihan Yang and Yifu Tang and Sichao Li and Longbin Lai and Zhengyi Yang},\n  year = {2026},\n  eprint = {2606.25632},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  url = {https://arxiv.org/abs/2606.25632}\n}"
+    "bibtex": "@misc{tang2026staying,\n  title = {Staying In Character: Role-Playing Agents with Perspective-Bounded Memory},\n  author = {Xushuo Tang and Junhe Zhang and Zihan Yang and Yifu Tang and Sichao Li and Longbin Lai and Zhengyi Yang},\n  year = {2026},\n  eprint = {2606.25632},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  url = {https://arxiv.org/abs/2606.25632}\n}"
   },
   {
     "id": "chen2026ahead",
@@ -2369,7 +2383,8 @@
       "Zhengyi Yang": "University of Sydney"
     },
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2607.18465",
+    "doi": "10.48550/arXiv.2607.18465",
     "arxiv": "2607.18465",
     "abstract": "Crowdsourced labeling provides valuable labeled data for domains across natural language processing, computer vision, and video. Label aggregation aims to infer latent true labels from noisy and biased annotations, with the key lying in annotator reliability estimation. Despite promising progress, existing approaches struggle with one real-world bottleneck: most individual annotators label only a small subset of tasks, making accurate annotator estimation highly intractable. In this paper, we focus on the considerably more challenging multi-class label aggregation and propose AHEAD (cross-Annotator learning and High-confidEnce Annotator-guideD label aggregation), a cross-annotator learning framework that advances annotator reliability estimation by leveraging the population-level data. Specifically, AHEAD first learns high-dimensional cross-annotator contexts via a graph neural network, deriving multi-view, complementary annotator embeddings by aggregating individual-level annotator features with contextual information. These embeddings are then decoded into interpretable annotator-specific confusion matrices to fit the observed labels. We formulate a composite objective incorporating high-confidence annotators to alleviate the unsupervised training issues faced by prior models. Experiments on 10 real-world datasets spanning NLP, CV, Video, and Audio show that AHEAD substantially improves label accuracy, increasing average accuracy from 68.75% to 73.23%, with gains of up to 14.9% in the best case. Meanwhile, scalability experiments on the largest dataset further demonstrate the overall superiority of our method.",
     "tags": [
@@ -2948,6 +2963,7 @@
       "ccf": "B"
     },
     "doi": "10.1007/978-981-95-7394-3_25",
+    "abstract": "This study compares reachability indexes across 1,400 graphs and more than 38,000 query configurations. It evaluates the trade-off between index size and query time and uses a decision tree to identify which graph and workload characteristics favor each method. The resulting guidelines help users select an index for their workload and resource constraints.",
     "tags": [
       "Graph",
       "Reachability",
@@ -3816,7 +3832,8 @@
       "Zhengyi Yang"
     ],
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2511.21712",
+    "doi": "10.48550/arXiv.2511.21712",
     "arxiv": "2511.21712",
     "abstract": "Environmental, Social, and Governance (ESG) reports have become central to how companies communicate climate risk, social impact, and governance practices, yet they are still published primarily as long, heterogeneous PDF documents. This makes it difficult to systematically answer seemingly simple questions. Existing tools either rely on brittle rule-based extraction or treat ESG reports as generic text, without explicitly modelling the underlying reporting standards. We present EulerESG, an LLM-powered system for automating ESG disclosure analysis with explicit awareness of ESG frameworks. EulerESG combines (i) dual-channel retrieval and LLM-driven disclosure analysis over ESG reports, and (ii) an interactive dashboard and chatbot for exploration, benchmarking, and explanation. Using four globally recognised companies and twelve SASB sub-industries, we show that EulerESG can automatically populate standard-aligned metric tables with high fidelity (up to 0.95 average accuracy) while remaining practical in end-to-end runtime, and we compare several recent LLM models in this setting. The full implementation, together with a demonstration video, is publicly available at https://github.com/UNSW-database/EulerESG.",
     "tags": [
@@ -3871,7 +3888,8 @@
       "Chen Tian"
     ],
     "venue": "arXiv",
-    "venueUrl": "https://arxiv.org/",
+    "venueUrl": "https://arxiv.org/abs/2511.01633",
+    "doi": "10.48550/arXiv.2511.01633",
     "arxiv": "2511.01633",
     "abstract": "Graph Chain-of-Thought (Graph-CoT) enables large language models (LLMs) to perform step-by-step reasoning over graph-structured knowledge, but existing pipelines suffer from low accuracy, excessive token usage, high latency, and low throughput due to single-agent monolithic prompts, repeated context re-encoding, and inefficient serving execution. We present GLM, the first multi-agent Graph-CoT system co-designed with an optimized LLM serving architecture. GLM decomposes reasoning into specialized agents for classification, reasoning, action generation, and graph retrieval, enabling branching and selective context sharing to reduce prompt length and reasoning iterations while preserving reasoning quality, thereby improving accuracy and reducing overall token consumption. To scale inference, we introduce a Graph-CoT-aware LLM inference mechanism with graph-specific KV-cache management, priority-based eviction, and pipelined execution to improve serving efficiency. Experiments demonstrate that GLM improves answer accuracy by up to 38%, reduces token cost by up to 95.7%, lowers inference latency by 90.3%, and achieves up to 15.1x higher throughput compared to state-of-the-art Graph-CoT baselines, enabling efficient adoption for complex real-world reasoning at scale.",
     "tags": [
@@ -5791,6 +5809,6 @@
     "researchAreas": [
       "Scalable Data Systems"
     ],
-    "bibtex": "@inproceedings{lai2019improving,\n  title = {Improving Distribued Subgraph Matching Algorithm on Timely Dataflow},\n  author = {Lai, Zhengmin and Yang, Zhengyi and Lai, Longbin},\n  url = {http://dx.doi.org/10.1109/ICDEW.2019.000-2},\n  doi = {10.1109/icdew.2019.000-2},\n  booktitle = {2019 IEEE 35th International Conference on Data Engineering Workshops (ICDEW)},\n  publisher = {IEEE},\n  year = {2019},\n  month = Apr,\n  pages = {266-273}\n}"
+    "bibtex": "@inproceedings{lai2019improving,\n  title = {Improving Distributed Subgraph Matching Algorithm on Timely Dataflow},\n  author = {Lai, Zhengmin and Yang, Zhengyi and Lai, Longbin},\n  url = {http://dx.doi.org/10.1109/ICDEW.2019.000-2},\n  doi = {10.1109/icdew.2019.000-2},\n  booktitle = {2019 IEEE 35th International Conference on Data Engineering Workshops (ICDEW)},\n  publisher = {IEEE},\n  year = {2019},\n  month = Apr,\n  pages = {266-273}\n}"
   }
 ]
