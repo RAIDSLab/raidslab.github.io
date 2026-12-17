@@ -91,11 +91,52 @@
     "bibtex": "@article{wang2027fenwalker,\n  title = {FenWalker: Towards FPGA Accelerated Dynamic Graph Random Walks on Massive Graphs},\n  author = {Wang, Li and Huan, Chengying and Yang, Zhengyi and Su, Yi and Wang, Pinhuan and Chen, Xinyu and Gu, Rong and Wang, Zhibin and Chen, Guihai and Tian, Chen},\n  journal = {Proceedings of the ACM on Management of Data},\n  volume = {4},\n  number = {6},\n  pages = {1--28},\n  year = {2026},\n  month = dec,\n  publisher = {Association for Computing Machinery (ACM)},\n  issn = {2836-6573},\n  doi = {10.1145/3856344},\n  url = {https://doi.org/10.1145/3856344}\n}"
   },
   {
-    "id": "chen2027ganns",
+    "id": "zhang2027randomization",
     "type": "conference",
     "status": "accepted",
     "year": 2027,
     "displayOrder": 3,
+    "title": "Randomization in Learning from Symmetric Equivalence Queries",
+    "authors": [
+      "Guangjian Zhang",
+      "Zhengyi Yang",
+      "Sichao Li",
+      "Xiaoyang Wang"
+    ],
+    "authorAffiliations": {
+      "Guangjian Zhang": "University of New South Wales",
+      "Zhengyi Yang": "The University of Sydney",
+      "Sichao Li": "The University of Sydney",
+      "Xiaoyang Wang": "University of New South Wales"
+    },
+    "venue": "International Conference on Learning Representations",
+    "venueShort": "ICLR",
+    "venueUrl": "https://iclr.cc/Conferences/2027",
+    "track": "Main Conference",
+    "rankings": {
+      "core2023": "A*",
+      "icore2026": "A*",
+      "ccf": "A"
+    },
+    "pdf": "https://openreview.net/pdf?id=jYDoKhlD6g",
+    "abstract": "When a learner proposes an incorrect hypothesis, the rule for choosing a counterexample can determine whether randomization helps. This paper resolves a question posed by Braverman et al. at COLT 2026. For a fixed target, some symmetric feedback rules force deterministic learners to make logarithmically many queries even on classes of Littlestone dimension one, while randomized learners need only a constant number in expectation. If each query instead draws a fresh checking order from a known distribution and returns the first disagreement, a deterministic learner achieves an expected query bound linear in the Littlestone dimension. The paper also shows how allowing the target to change between queries alters these guarantees.",
+    "tags": [
+      "Machine Learning",
+      "Learning Theory",
+      "Equivalence Queries",
+      "Query Complexity",
+      "Randomization"
+    ],
+    "researchAreas": [
+      "Responsible Data Intelligence"
+    ]
+  },
+  {
+    "id": "chen2027ganns",
+    "type": "conference",
+    "status": "accepted",
+    "year": 2027,
+    "displayOrder": 4,
     "title": "Beyond Overlap: Hierarchical Graph Abstraction for Out-of-Core Vector Search",
     "authors": [
       "Lizheng Chen",
@@ -154,7 +195,7 @@
     "type": "conference",
     "status": "published",
     "year": 2027,
-    "displayOrder": 4,
+    "displayOrder": 5,
     "title": "PTIL: Partitioned Tree-Cover Interval Labeling for Restricted-Domain Reachability Queries",
     "authors": [
       "Huangleshuai He",
@@ -205,7 +246,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2027,
-    "displayOrder": 5,
+    "displayOrder": 6,
     "title": "ECHO: Decoding Answers, Not Programs, for Knowledge Base Question Answering",
     "authors": [
       "Jiate Liu",
@@ -255,7 +296,7 @@
     "type": "conference",
     "status": "accepted",
     "year": 2027,
-    "displayOrder": 6,
+    "displayOrder": 7,
     "title": "MDTE: Minority-Aware Diffusion over Temporal Edge Events for Imbalanced Node Classification",
     "authors": [
       "Zelong Zhou",
