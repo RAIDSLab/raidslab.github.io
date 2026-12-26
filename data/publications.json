@@ -56,6 +56,9 @@
       "Guihai Chen",
       "Chen Tian"
     ],
+    "correspondingAuthors": [
+      "Chengying Huan"
+    ],
     "authorAffiliations": {
       "Li Wang": "Nanjing University",
       "Chengying Huan": "Nanjing University",
@@ -153,8 +156,13 @@
       "Chen Tian",
       "Chengying Huan"
     ],
-    "correspondingAuthors": [
+    "coFirstAuthors": [
+      "Lizheng Chen",
+      "Pinhuan Wang",
       "Shaonan Ma"
+    ],
+    "correspondingAuthors": [
+      "Chengying Huan"
     ],
     "authorAffiliations": {
       "Lizheng Chen": "Nanjing University",
@@ -622,6 +630,9 @@
       "Zhengyi Yang",
       "Xuemin Lin"
     ],
+    "correspondingAuthors": [
+      "Fan Li"
+    ],
     "venue": "IEEE International Conference on Data Engineering",
     "venueShort": "ICDE",
     "venueUrl": "https://icde2026.github.io/",
@@ -714,8 +725,7 @@
       "Jing Fan"
     ],
     "correspondingAuthors": [
-      "Bin Cao",
-      "Jing Fan"
+      "Bin Cao"
     ],
     "coFirstAuthors": [
       "Tianming Zhang",
