@@ -41,6 +41,7 @@
     "type": "conference",
     "status": "published",
     "year": 2027,
+    "publishedOnline": "2026-12-10",
     "displayOrder": 2,
     "title": "FenWalker: Towards FPGA Accelerated Dynamic Graph Random Walks on Massive Graphs",
     "authors": [
@@ -259,6 +260,9 @@
       "Bocheng Han",
       "Junda Lu"
     ],
+    "correspondingAuthors": [
+      "Zhengyi Yang"
+    ],
     "authorAffiliations": {
       "Jiate Liu": "University of New South Wales",
       "Zhengyi Yang": "The University of Sydney",
@@ -306,6 +310,9 @@
       "Chenyu Hou",
       "Bin Cao",
       "Jing Fan"
+    ],
+    "correspondingAuthors": [
+      "Tianming Zhang"
     ],
     "authorAffiliations": {
       "Zelong Zhou": "Zhejiang University of Technology",
